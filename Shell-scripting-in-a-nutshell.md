@@ -1,4 +1,4 @@
-## Sections
+# Sections
 - [Introduction](#introduction)
 - [Shebang](#shebang)
 - [Variables](#variables)
