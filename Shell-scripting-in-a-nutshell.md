@@ -1,5 +1,3 @@
-# Shell scripts
-
 ## Sections
 - [Introduction](#introduction)
 - [Shebang](#shebang)
