@@ -1,5 +1,3 @@
-# Exit status / Return code
-
 # Sections
 - [Introduction](#introduction)
 - [Checking the exit status](#checking-the-exit-status)
