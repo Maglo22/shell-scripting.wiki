@@ -1,4 +1,3 @@
-# Sections
 - [Introduction](#introduction)
 - [Checking the exit status](#checking-the-exit-status)
 - [Chain commands](#chain-commands)
