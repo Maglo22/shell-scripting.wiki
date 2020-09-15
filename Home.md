@@ -1,1 +1,6 @@
 Information and exercises from [Bash Scripting and Shell Programming (Linux Command Line)](https://www.udemy.com/share/101X5SCUIZclZSQ3o=/) course in Udemy.
+
+# Pages
+The pages are divided as in the sections of the course.
+- [Shell scripting in a nutshell](https://github.com/Maglo22/shell-scripting/wiki/Shell-scripting).
+- [Return codes and exit statuses](https://github.com/Maglo22/shell-scripting/wiki/Return-code-and-exit-statuses).
