@@ -97,7 +97,7 @@ In a for loop:
 
 for FILE in /var/www/*.html
 do
-	echo "Copying $FILE"
-	cp $FILE /var/www-just-html
+    echo "Copying $FILE"
+    cp $FILE /var/www-just-html
 done
 ```
