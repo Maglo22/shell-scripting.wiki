@@ -4,3 +4,4 @@ Information and exercises from [Bash Scripting and Shell Programming (Linux Comm
 The pages are divided just like the course sections.
 - [Shell scripting in a nutshell](https://github.com/Maglo22/shell-scripting/wiki/Shell-scripting-in-a-nutshell).
 - [Return codes and exit statuses](https://github.com/Maglo22/shell-scripting/wiki/Return-code-and-exit-statuses).
+- [Functions](https://github.com/Maglo22/shell-scripting/wiki/Functions)
