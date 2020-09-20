@@ -6,3 +6,5 @@ The pages are divided just like the course sections.
 - [Return codes and exit statuses](https://github.com/Maglo22/shell-scripting/wiki/Return-code-and-exit-statuses).
 - [Functions](https://github.com/Maglo22/shell-scripting/wiki/Functions).
 - [Wildcards](https://github.com/Maglo22/shell-scripting/wiki/Wildcards).
+- [Case statements](https://github.com/Maglo22/shell-scripting/wiki/Case-statements).
+- [Logging](https://github.com/Maglo22/shell-scripting/wiki/Logging).
