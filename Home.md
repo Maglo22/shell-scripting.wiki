@@ -8,3 +8,5 @@ The pages are divided just like the course sections.
 - [Wildcards](https://github.com/Maglo22/shell-scripting/wiki/Wildcards).
 - [Case statements](https://github.com/Maglo22/shell-scripting/wiki/Case-statements).
 - [Logging](https://github.com/Maglo22/shell-scripting/wiki/Logging).
+- [While loops](https://github.com/Maglo22/shell-scripting/wiki/While-loops).
+- [Debugging](https://github.com/Maglo22/shell-scripting/wiki/Debugging).
