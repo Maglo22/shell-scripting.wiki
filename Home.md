@@ -10,3 +10,4 @@ The pages are divided just like the course sections.
 - [Logging](https://github.com/Maglo22/shell-scripting/wiki/Logging).
 - [While loops](https://github.com/Maglo22/shell-scripting/wiki/While-loops).
 - [Debugging](https://github.com/Maglo22/shell-scripting/wiki/Debugging).
+- [Data manipulation and Text transformations with Sed](https://github.com/Maglo22/shell-scripting/wiki/Data-manipulation-and-Text-transformations-with-Sed).
