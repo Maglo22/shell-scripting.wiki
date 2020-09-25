@@ -123,9 +123,9 @@ Syntax:
 ```bash
 if [ condition-is-true ]
 then
-	command 1
-	command 2
-	command n
+    command 1
+    command 2
+    command n
 fi
 ```
 
@@ -133,9 +133,9 @@ fi
 ```bash
 if [ condition-is-true ]
 then
-	command 1
+    command 1
 else
-	command 2
+    command 2
 fi
 ```
 
@@ -143,12 +143,12 @@ fi
 ```bash
 if [ condition-is-true ]
 then
-	command 1
+    command 1
 elif [ condition-is-true ]
 then
-	command 2
+    command 2
 else
-	command 3
+    command 3
 fi
 ```
 Example:
@@ -158,12 +158,12 @@ MY_SHELL="csh"
 
 if [ "$MY_SHELL" = "bash"]
 then
-	echo "You seem to like the bash shell."
+    echo "You seem to like the bash shell."
 elif [ "$MY_SHELL" = "csh"]
 then
-	echo "This is the csh shell."
+    echo "This is the csh shell."
 else
-	echo "I dont know what bash is this."
+    echo "I dont know what bash is this."
 fi
 ```
 
@@ -171,9 +171,9 @@ fi
 ```bash
 for VARIABLE_NAME in ITEM_1 ITEM_N
 do
-	command 1
-	command 2
-	command n
+    command 1
+    command 2
+    command n
 done
 ```
 Examples:
@@ -183,7 +183,7 @@ COLORS="red green blue"
 
 for COLOR in $COLORS
 do
-	echo "COLOR: $COLOR"
+    echo "COLOR: $COLOR"
 done
 ```
 
@@ -194,8 +194,8 @@ DATE=$(date +%F)
 
 for PICTURE in $PICTURES
 do
-	echo "Renaming ${PICTURE} to ${DATE}-${PICTURE}"
-	mv ${PICTURE} ${DATE}-${PICTURE}
+    echo "Renaming ${PICTURE} to ${DATE}-${PICTURE}"
+    mv ${PICTURE} ${DATE}-${PICTURE}
 done
 ```
 
@@ -230,12 +230,12 @@ echo "Executing script: $0"
 
 for USER in $@ # @ -> access all positional params
 do
-	echo "Archiving the user: $USER"
-	# Lock the account
-	passwd -l $USER
+    echo "Archiving the user: $USER"
+    # Lock the account
+    passwd -l $USER
 	
-	# Create archive of the home directory
-	tar cf /archives/${USER}.tar.gz /home/${USER}
+    # Create archive of the home directory
+    tar cf /archives/${USER}.tar.gz /home/${USER}
 done
 ```
 
